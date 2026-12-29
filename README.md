@@ -31,4 +31,4 @@ Link: Otus arch - FSM.png
 
 ## 8. Additional consideration: Check similar room availability and make an offer to the first guest
 
-Link: 
+Link: https://github.com/luchik2018/hotel-booking-system-architecture/blob/4ee4a6968e85e6d031ad1da362b95dd4a0c30647/Otus%20arch%20-%20FSM%20alt%20option.png
