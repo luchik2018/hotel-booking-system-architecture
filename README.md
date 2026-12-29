@@ -6,7 +6,7 @@
 
 ## 3. C4_System Context: Defines the system boundary and external interactions. 
 
-Link: Otus arch - C4 context.png
+Link: [Otus arch - C4 context.png](https://github.com/luchik2018/hotel-booking-system-architecture/blob/46f413f17222352c328120ca7d1b87aae72a3722/Otus%20arch%20-%20C4%20context.png)
 
 ## 4. C4_Container Diagram: Defines applications, data stores and responsibilities.
 
