@@ -10,7 +10,7 @@ Link: [Otus arch - C4 context.png](https://github.com/luchik2018/hotel-booking-s
 
 ## 4. C4_Container Diagram: Defines applications, data stores and responsibilities.
 
-Link: Otus arch - C4 context.png
+Link: [Otus arch - C4 context.png](https://github.com/luchik2018/hotel-booking-system-architecture/blob/bafca81bb7838f2ec14c9bd9a3045f0f0ee74da4/Otus%20arch%20-%20C%204%20containers.png)
 
 ## 5. Finite State Machine: Defines booking states, transitions and late payment handling.
 
