@@ -4,11 +4,17 @@
 
 ## 2. Sequence Diagram: Illustrates the late payment confirmation scenario.
 
-## 3. C4_System Context: Defines the system boundary and external interactions. Otus arch - C4 context.png
+## 3. C4_System Context: Defines the system boundary and external interactions. 
+
+Link: Otus arch - C4 context.png
 
 ## 4. C4_Container Diagram: Defines applications, data stores and responsibilities.
 
+Link: 
+
 ## 5. Finite State Machine: Defines booking states, transitions and late payment handling.
+
+Link: 
 
 ## 6. Architecture Decisions:
 
@@ -24,3 +30,5 @@
 - Refunds can be initiated through the payment provider.
 
 ## 8. Additional consideration: Check similar room availability and make an offer to the first guest
+
+Link: 
