@@ -31,6 +31,9 @@ Link: [Otus arch - FSM.png](https://github.com/luchik2018/hotel-booking-system-a
 - Booking reinstatement is permitted by the business.
 - Refunds can be initiated through the payment provider.
 
-## 8. Additional consideration: Check similar room availability and make an offer to the first guest
+## 8. ADR:
+Link: https://github.com/luchik2018/hotel-booking-system-architecture/blob/1615c62a782482e6b1cba8a189859b690cb7aaac/Otus%20%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BA%D0%B0%201.txt
+
+## 9. Additional consideration: Check similar room availability and make an offer to the first guest
 
 Link: [Otus arch - FSM alt option.png](https://github.com/luchik2018/hotel-booking-system-architecture/blob/7b5b1a8e6f92116ebcdb49f31458c18be6a0a62c/Otus%20arch%20-%20FSM%20alt%20option.png) 
