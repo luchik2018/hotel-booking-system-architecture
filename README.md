@@ -4,7 +4,7 @@
 
 ## 2. Sequence Diagram: Illustrates the late payment confirmation scenario.
 
-Link: [Otus Scenario 2 Sequence Diagram.png](https://github.com/luchik2018/hotel-booking-system-architecture/blob/7f6156ab992f86e9ed6170e4ee4300942d8d2f43/Otus%20Scenario%202%20Sequence%20Diagram.png)
+Link: [Otus Scenario 2 Sequence Diagram.png](https://github.com/luchik2018/hotel-booking-system-architecture/blob/b2e12b22941777ae3d20efdc3d229b4398d72611/Otus%20Scenario%202%20Sequence%20Diagram.png)
 
 ## 3. C4_System Context: Defines the system boundary and external interactions. 
 
