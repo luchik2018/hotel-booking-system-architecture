@@ -1,6 +1,6 @@
 # Room Booking Management System Architecture
 
-## 1. Problem Statement: A payment confirmation may arrive after a temporary room reservation has expired and the room has been allocated to another guest.
+## 1. Problem Statement: Scenario 2 - Late Payment Confirmation After Reservation Expiry
 
 ## 2. Sequence Diagram: Illustrates the late payment confirmation scenario.
 
