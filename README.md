@@ -4,7 +4,7 @@
 
 ## 2. Sequence Diagram: Illustrates the late payment confirmation scenario.
 
-## 3. C4_System Context: Defines the system boundary and external interactions.
+## 3. C4_System Context: Defines the system boundary and external interactions. Otus arch - C4 context.png
 
 ## 4. C4_Container Diagram: Defines applications, data stores and responsibilities.
 
