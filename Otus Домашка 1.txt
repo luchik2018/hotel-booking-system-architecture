@@ -1,0 +1,36 @@
+﻿ADR_001: Handling Late Payment Confirmations
+Status: Proposed
+Context
+A payment confirmation may arrive after a temporary room reservation has expired. During this period, the room may have been allocated to another guest. The system must prevent double booking and ensure that a successful payment does not remain unresolved.
+
+Alternatives: Issue refund or Offer another room
+
+Approaches comparison
+
+1 - Automatically refund late payments
+
+Pluses: 	Simple implementation and predictable behaviour
+Minuses: 	Lost bookings along with unnecessary refunds
+	
+2 - 	Offer an alternative room
+
+Pluses:         May retain the customer and revenue
+Minuses: 	Requires customer consent and additional workflow
+	
+Decision
+
+1. Recheck room availability upon receiving a late payment confirmation. If the original room is still available and booking reinstatement is permitted, allocate the room and confirm the booking.
+2. If the room is unavailable, initiate a refund. Offering an alternative room may be considered as a future enhancement.
+
+Consequences
+
+* Duplicate payment notifications must not trigger duplicate bookings or refunds
+* Booking and payment statuses must be managed independently
+* The first guest must be notified of the booking or instant refund 
+* The second guest's confirmed booking must remain unaffected
+
+Assumptions
+
+* The business permits reinstatement if expired bookings conditions are not changed
+* The payment provider supports refunds.
+* Payment notifications may arrive asynchronously.
