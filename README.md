@@ -14,7 +14,7 @@ Link: Otus arch - C4 context.png
 
 ## 5. Finite State Machine: Defines booking states, transitions and late payment handling.
 
-Link: Otus arch - FSM.png
+Link: [Otus arch - FSM.png](https://github.com/luchik2018/hotel-booking-system-architecture/blob/73ee071f1f651be7130fed35ca17aea2d31f9c36/Otus%20arch%20-%20FSM.png)
 
 ## 6. Architecture Decisions:
 
