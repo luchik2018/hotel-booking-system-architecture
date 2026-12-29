@@ -32,7 +32,7 @@ Link: [Otus arch - FSM.png](https://github.com/luchik2018/hotel-booking-system-a
 - Refunds can be initiated through the payment provider.
 
 ## 8. ADR:
-Link: https://github.com/luchik2018/hotel-booking-system-architecture/blob/1615c62a782482e6b1cba8a189859b690cb7aaac/Otus%20%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BA%D0%B0%201.txt
+Link: [Otus Домашка 1.txt](https://github.com/luchik2018/hotel-booking-system-architecture/blob/1615c62a782482e6b1cba8a189859b690cb7aaac/Otus%20%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BA%D0%B0%201.txt) 
 
 ## 9. Additional consideration: Check similar room availability and make an offer to the first guest
 
